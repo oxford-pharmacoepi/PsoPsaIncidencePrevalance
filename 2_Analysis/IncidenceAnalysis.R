@@ -5,12 +5,15 @@ print(paste0("- Getting denominator: general population"))
 info(logger, "- Getting denominator: general population")
 cdm$denominator <- generateDenominatorCohortSet(
   cdm = cdm,
-  startDate = as.Date("2007-01-01"),
+  startDate = as.Date("2000-01-01"),
   ageGroups =list(
-    c(40, 150),
-    c(40, 64),
-    c(65, 79),
-    c(80, 150)
+    c(0, 17),
+    c(18, 24),
+    c(25, 34),
+    c(35, 44),
+    c(45, 54),
+    c(55, 64),
+    c(65, 150),
   ),
   sex = c("Male", "Female", "Both"),
   daysPriorHistory = 365
