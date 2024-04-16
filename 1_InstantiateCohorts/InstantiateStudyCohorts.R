@@ -6,7 +6,8 @@ outcome_cohorts <- readCohortSet(here(
 ))
 info(logger, "- getting outcomes")
 cdm <- generateCohortSet(cdm, outcome_cohorts,
-                         cohortTableName = outcome_table_name,
+                         name = outcome_table_name,
+                         compute_attrition = TRUE,
                          overwrite = TRUE
 )
 info(logger, "- got outcomes")

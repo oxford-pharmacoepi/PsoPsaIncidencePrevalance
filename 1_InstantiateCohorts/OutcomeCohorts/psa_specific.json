@@ -17,7 +17,8 @@
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "SNOMED"
-            }
+            },
+            "includeDescendants": true
           },
           {
             "concept": {
@@ -45,7 +46,8 @@
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "SNOMED"
-            }
+            },
+            "includeDescendants": true
           },
           {
             "concept": {
@@ -59,7 +61,8 @@
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "SNOMED"
-            }
+            },
+            "includeDescendants": true
           },
           {
             "concept": {
@@ -73,7 +76,8 @@
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "SNOMED"
-            }
+            },
+            "includeDescendants": true
           },
           {
             "concept": {
@@ -87,7 +91,8 @@
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "SNOMED"
-            }
+            },
+            "includeDescendants": true
           },
           {
             "concept": {
@@ -101,7 +106,8 @@
               "STANDARD_CONCEPT": "S",
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "SNOMED"
-            }
+            },
+            "includeDescendants": true
           }
         ]
       }
