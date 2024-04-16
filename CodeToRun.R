@@ -18,7 +18,7 @@ library(CDMConnector)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
-db.name<-"CPRD"
+db.name<-"cprd100k"
 # Set output folder location -----
 # the path to a folder where the results from this analysis will be saved
 # to set the location within the project with folder called "ouput, we can use: here("output")
@@ -29,10 +29,18 @@ output.folder<-here("Results", db.name)
 # database connection details
 # connect to database
 user<-Sys.getenv("DB_USER")
-password<- Sys.getenv("DB_PASSWORD")
 port<-Sys.getenv("DB_PORT") 
 host<-Sys.getenv("DB_HOST") 
-server_dbi<-Sys.getenv("DB_SERVER_cdm_aurum_202106_dbi")
+server_dbi <-Sys.getenv("DB_SERVER_DBI_gold202307")
+##THIN
+#server_dbi <-Sys.getenv("DBI_THIN_be")
+#server_dbi <-Sys.getenv("DBI_THIN_es")
+#server_dbi <-Sys.getenv("DBI_THIN_it")
+#server_dbi <-Sys.getenv("DBI_THIN_ro")
+#server_dbi <-Sys.getenv("DBI_THIN_uk")
+#server_dbi <-Sys.getenv("DBI_THIN_fr")
+##P+
+#
 
 # Specify cdm_reference via DBI connection details -----
 # In this study we also use the DBI package to connect to the database
@@ -43,7 +51,7 @@ db <- dbConnect(RPostgres::Postgres(),
                 port = port,
                 host = host, 
                 user = user, 
-                password = password)
+                password =  Sys.getenv("DB_PASSWORD"))
 # eg for postgres 
 # db <- dbConnect(RPostgres::Postgres(), dbname = server_dbi, port = port, host = host, user = user,
 #                 password = password)

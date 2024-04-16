@@ -12,8 +12,8 @@ deno=paste0("deno_",db.name)
 # general population  -----
 print(paste0("- Getting denominator: general population"))
 info(logger, "- Getting denominator: general population")
-cdm$denominator <- generateDenominatorCohortSet(
-  cdm = cdm,
+cdm <- generateDenominatorCohortSet(
+  cdm,
   name = deno,
   cohortDateRange = as.Date(c("2000-01-01", "2019-12-31")),
   ageGroup =list(
@@ -23,10 +23,10 @@ cdm$denominator <- generateDenominatorCohortSet(
     c(35, 44),
     c(45, 54),
     c(55, 64),
-    c(65, 150),
+    c(65, 150)
   ),
   sex = c("Male", "Female", "Both"),
-  daysPriorObservation = 365,
+  daysPriorObservation = c(0, 365),
   requirementInteractions = TRUE
 )
 print(paste0("- Got denominator: general population"))
@@ -56,6 +56,8 @@ info(logger, "- Got incidence: study population")
 if (!file.exists(output.folder)){
   dir.create(output.folder, recursive = TRUE)}
 
+write_csv(inc, here(output.folder, paste0(
+  "inc_psa_pso", cdmName(cdm), "_" ,format(Sys.time(), "_%Y_%m_%d"), ".csv")))
 
 # add code for combining and exporting results
 
