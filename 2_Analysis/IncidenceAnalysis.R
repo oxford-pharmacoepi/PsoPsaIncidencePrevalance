@@ -1,3 +1,12 @@
+start<-Sys.time()
+
+# start log ----
+log_file <- paste0(output.folder, "/log.txt")
+logger <- create.logger()
+logfile(logger) <- log_file
+level(logger) <- "INFO"
+
+
 # add code for getting denominator and estimating incidence below
 deno=paste0("deno_",db.name)
 # general population  -----
@@ -40,32 +49,13 @@ inc <- estimateIncidence(
   minCellCount = 5
 )
 
-
 print(paste0("- Got incidence: study population"))
 info(logger, "- Got incidence: study population")
-
 
 # output files ----
 if (!file.exists(output.folder)){
   dir.create(output.folder, recursive = TRUE)}
 
-start<-Sys.time()
-
-# start log ----
-log_file <- paste0(output.folder, "/log.txt")
-logger <- create.logger()
-logfile(logger) <- log_file
-level(logger) <- "INFO"
-
-# instantiate study cohorts ----
-info(logger, 'INSTANTIATING STUDY COHORTS')
-source(here("1_InstantiateCohorts","InstantiateStudyCohorts.R"))
-info(logger, 'GOT STUDY COHORTS')
-
-# Run incidence rate analysis ----
-info(logger, 'RUNNING INCIDENCE RATE ANALYSIS')
-source(here("2_Analysis","IncidenceAnalysis.R"))
-info(logger, 'INCIDENCE RATE ANALYSIS RAN')
 
 # add code for combining and exporting results
 
