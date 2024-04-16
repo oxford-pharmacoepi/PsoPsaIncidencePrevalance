@@ -37,10 +37,7 @@ inc <- estimateIncidence(
   interval = "years",
   outcomeWashout = Inf,
   repeatedEvents = FALSE,
-  minCellCount = 5,
-  #strata = list(),
-  includeOverallStrata = TRUE,
-  returnParticipants = FALSE
+  minCellCount = 5
 )
 
 
