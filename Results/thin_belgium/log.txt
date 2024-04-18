@@ -5,3 +5,11 @@ INFO  [2024-04-18 15:33:31] - got outcomes
 INFO  [2024-04-18 15:33:31] GOT STUDY COHORTS
 INFO  [2024-04-18 15:33:31] RUNNING INCIDENCE RATE ANALYSIS
 INFO  [2024-04-18 15:33:31] - Getting denominator: general population
+INFO  [2024-04-18 15:45:55] - Got denominator: general population
+INFO  [2024-04-18 15:45:55] - Getting incidence: study population
+INFO  [2024-04-18 15:55:58] - Got incidence: study population
+INFO  [2024-04-18 15:55:58] - Getting period prevalence: study population
+INFO  [2024-04-18 16:00:00] - Got period prevalence: study population
+INFO  [2024-04-18 16:00:00] - Getting point prevalence: study population
+INFO  [2024-04-18 16:03:39] - Got point prevalence: study population
+INFO  [2024-04-18 16:03:39] INCIDENCE RATE ANALYSIS RAN

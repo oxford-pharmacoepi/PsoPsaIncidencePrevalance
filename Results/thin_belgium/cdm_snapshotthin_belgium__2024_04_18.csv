@@ -1,0 +1,2 @@
+cdm_name,cdm_source_name,cdm_description,cdm_documentation_reference,cdm_version,cdm_holder,cdm_release_date,vocabulary_version,person_count,observation_period_count,earliest_observation_period_start_date,latest_observation_period_end_date,snapshot_date
+thin_belgium,Cegedim THIN BE,Cegedim THIN (BE) database,NA,5.3.1,cegedim,2023-03-03,v5.0 09-SEP-22,2023580,2019256,2008-01-01,2024-01-23,2024-04-18
