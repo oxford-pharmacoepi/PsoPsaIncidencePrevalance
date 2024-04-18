@@ -1,0 +1,7 @@
+INFO  [2024-04-18 15:33:05] INSTANTIATING STUDY COHORTS
+INFO  [2024-04-18 15:33:05] - getting outcome definitions
+INFO  [2024-04-18 15:33:05] - getting outcomes
+INFO  [2024-04-18 15:33:31] - got outcomes
+INFO  [2024-04-18 15:33:31] GOT STUDY COHORTS
+INFO  [2024-04-18 15:33:31] RUNNING INCIDENCE RATE ANALYSIS
+INFO  [2024-04-18 15:33:31] - Getting denominator: general population
