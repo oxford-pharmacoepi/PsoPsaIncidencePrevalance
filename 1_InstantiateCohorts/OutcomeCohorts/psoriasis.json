@@ -1309,36 +1309,13 @@
     "CriteriaList": [
       {
         "ConditionOccurrence": {
-          "CodesetId": 5,
-          "OccurrenceStartDate": {
-            "Value": "2000-01-01",
-            "Extent": "2018-12-31",
-            "Op": "bt"
-          },
-          "Age": {
-            "Value": 18,
-            "Op": "gte"
-          }
-        }
-      },
-      {
-        "Observation": {
-          "CodesetId": 5,
-          "OccurrenceStartDate": {
-            "Value": "2000-01-01",
-            "Extent": "2018-12-31",
-            "Op": "bt"
-          },
-          "Age": {
-            "Value": 18,
-            "Op": "gte"
-          }
+          "CodesetId": 5
         }
       }
     ],
     "ObservationWindow": {
       "PriorDays": 0,
-      "PostDays": 365
+      "PostDays": 0
     },
     "PrimaryCriteriaLimit": {
       "Type": "First"
@@ -1350,60 +1327,7 @@
   "ExpressionLimit": {
     "Type": "First"
   },
-  "InclusionRules": [
-    {
-      "name": "No history of psoriatic arthritis ",
-      "expression": {
-        "Type": "ALL",
-        "CriteriaList": [
-          {
-            "Criteria": {
-              "ConditionOccurrence": {
-                "CodesetId": 6
-              }
-            },
-            "StartWindow": {
-              "Start": {
-                "Coeff": -1
-              },
-              "End": {
-                "Days": 1,
-                "Coeff": 1
-              },
-              "UseEventEnd": false
-            },
-            "Occurrence": {
-              "Type": 0,
-              "Count": 0
-            }
-          },
-          {
-            "Criteria": {
-              "Observation": {
-                "CodesetId": 6
-              }
-            },
-            "StartWindow": {
-              "Start": {
-                "Coeff": -1
-              },
-              "End": {
-                "Days": 1,
-                "Coeff": 1
-              },
-              "UseEventEnd": false
-            },
-            "Occurrence": {
-              "Type": 0,
-              "Count": 0
-            }
-          }
-        ],
-        "DemographicCriteriaList": [],
-        "Groups": []
-      }
-    }
-  ],
+  "InclusionRules": [],
   "CensoringCriteria": [],
   "CollapseSettings": {
     "CollapseType": "ERA",

@@ -18,7 +18,7 @@ library(CDMConnector)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
-db.name<-"thin_belgium"
+db.name<-"cprd"
 #Add "TRUE" or "FALSE" (or T or F)
   run_first_time = T #TRUE when you have run this code once. False for first time run into a DB. (MPM: only FALSE when running P+ for 1st time)
   inst = T           #Do you want to instantiate your cohorts?  
@@ -38,9 +38,9 @@ output.folder<-here("Results", db.name)
 user<-Sys.getenv("DB_USER")
 port<-Sys.getenv("DB_PORT") 
 host<-Sys.getenv("DB_HOST") 
-#server_dbi <-Sys.getenv("DB_SERVER_DBI_gold202307")
+server_dbi <-Sys.getenv("DB_SERVER_DBI_gold202307")
 ##THIN
-server_dbi <-Sys.getenv("DBI_THIN_be")
+#server_dbi <-Sys.getenv("DBI_THIN_be")
 #server_dbi <-Sys.getenv("DBI_THIN_es")
 #server_dbi <-Sys.getenv("DBI_THIN_it")
 #server_dbi <-Sys.getenv("DBI_THIN_ro")
@@ -109,5 +109,4 @@ cdm <- CDMConnector::cdm_from_con(con = db,
 # Run the study ------
 source(here("RunStudy.R"))
 # after the study is run you should have a zip folder in your output folder to share
-
 
