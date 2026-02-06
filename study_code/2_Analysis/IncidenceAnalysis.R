@@ -29,7 +29,7 @@ results[["period_prev"]] <- estimatePeriodPrevalence(
   cdm = cdm,
   denominatorTable = "denominator",
   outcomeTable = "study_cohorts",
-  interval = c("years", "overall"),
+  interval = c("years"),
   completeDatabaseIntervals = TRUE
 )
 
@@ -37,5 +37,5 @@ results[["point_prev"]] <- estimatePointPrevalence(
   cdm = cdm,
   denominatorTable = "denominator",
   outcomeTable = "study_cohorts",
-  interval = c("years", "overall"),
+  interval = c("years"),
 )
