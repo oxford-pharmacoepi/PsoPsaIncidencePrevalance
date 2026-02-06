@@ -1,3 +1,5 @@
 .Rproj.user/*
 .Rproj.user
 study_code/results/*.csv
+study_shiny/data/*.RData
+study_shiny/rawData/*.csv
