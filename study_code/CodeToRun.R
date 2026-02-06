@@ -14,6 +14,8 @@ library(readr)
 library(log4r)
 library(stringr)
 library(CDMConnector)
+library(CohortConstructor)
+library(CohortCharacteristics)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
@@ -76,5 +78,4 @@ cdm$person %>%
 
 # Run the study ------
 source(here("RunStudy.R"))
-# after the study is run you should have a zip folder in your output folder to share
 

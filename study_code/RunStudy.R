@@ -1,30 +1,29 @@
-# output files ----
-if (!file.exists(output.folder)){
-  dir.create(output.folder, recursive = TRUE)}
 
-start<-Sys.time()
-
-# start log ----
-log_file <- paste0(output.folder, "/log.txt")
-logger <- create.logger()
-logfile(logger) <- log_file
-level(logger) <- "INFO"
+study_period <- c(as.Date("2012-01-01"), as.Date(NA))
 
 # instantiate study cohorts ----
-info(logger, 'INSTANTIATING STUDY COHORTS')
+cli::cli_inform("INSTANTIATING STUDY COHORTS")
 source(here("1_InstantiateCohorts","InstantiateStudyCohorts.R"))
-info(logger, 'GOT STUDY COHORTS')
+cli::cli_inform("GOT STUDY COHORTS")
+
+# general results ----
+results <- list()
+results[["snapshot"]] <- summariseOmopSnapshot(cdm)
+results[["code_use"]] <- summariseCohortCodeUse(cdm, 
+                                                cohortTable = "study_cohorts")
+
+# Run characterisation  ----
+cli::cli_inform('RUNNING CHARACTERISATION')
+source(here("2_Analysis","Characterisation.R"))
+cli::cli_inform('FINISHED CHARACTERISATION')
 
 # Run incidence rate analysis ----
-info(logger, 'RUNNING INCIDENCE RATE ANALYSIS')
+cli::cli_inform('RUNNING INCIDENCE RATE AND PREVALENCE')
 source(here("2_Analysis","IncidenceAnalysis.R"))
-info(logger, 'INCIDENCE RATE ANALYSIS RAN')
+cli::cli_inform('FINISHED INCIDENCE RATE AND PREVALENCE')
 
-# add code for combining and exporting results
-
-print("Done!")
-print("-- If all has worked, there should now be a zip folder with your results in the output folder to share")
-print("-- Thank you for running the study!")
-Sys.time()-start
-# readLines(log_file)
-
+# Combine and export results ----
+cli::cli_inform('EXPORTING RESULS')
+exportSummarisedResult(results, minCellCount = 5,
+                       path = here("results"))
+cli::cli_inform('STUDY FINISHED - CSV IN RESULTS FOLDER')

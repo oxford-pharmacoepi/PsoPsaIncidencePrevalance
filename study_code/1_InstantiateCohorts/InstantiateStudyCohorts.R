@@ -1,13 +1,12 @@
-# instantiate outcome cohorts
-info(logger, "- getting outcome definitions")
-outcome_cohorts <- readCohortSet(here(
-  "1_InstantiateCohorts",
-  "OutcomeCohorts"
-))
-info(logger, "- getting outcomes")
-cdm <- generateCohortSet(cdm, outcome_cohorts,
-                         cohortTableName = outcome_table_name,
-                         overwrite = TRUE
-)
-info(logger, "- got outcomes")
 
+
+codes <- importCodelist(here::here("1_InstantiateCohorts", "OutcomeCohorts"), "csv")
+
+cdm$study_cohorts <- conceptCohort(cdm, codes, "study_cohorts") |> 
+  requireIsFirstEntry() |> 
+  requireAge(ageRange = c(18, 150)) |> 
+  exitAtObservationEnd() 
+
+cdm$study_cohorts_char <- cdm$study_cohorts |> 
+  requireInDateRange(dateRange = study_period,
+                     name = "study_cohorts_char")
