@@ -1,7 +1,6 @@
 # Load packages ------
 
-# to install latest version of IncidencePrevalence
-# remotes::install_github("darwin-eu/IncidencePrevalence")
+# renv::restore()
 
 # load r packages
 library(CodelistGenerator)
