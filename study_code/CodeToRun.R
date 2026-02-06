@@ -51,24 +51,15 @@ db <- dbConnect(RPostgres::Postgres(),
 
 # Set database details -----
 # The name of the schema that contains the OMOP CDM with patient-level data
-cdm_database_schema<-"public"
-
-# The name of the schema that contains the vocabularies 
-# (often this will be the same as cdm_database_schema)
-vocabulary_database_schema<-cdm_database_schema
+cdm_database_schema<-"public_100k"
 
 # The name of the schema where results tables will be created 
 results_database_schema<-"results"
 
-# Name of outcome table in the result table where the outcome cohorts will be stored
-# Note, if there is an existing table in your results schema with the same names
-# it will be overwritten 
-outcome_table_name<-"pso_psa_inc"
-
 # create cdm reference ----
-cdm <- CDMConnector::cdm_from_con(con = db, 
-                                  cdm_schema = cdm_database_schema,
-                                  write_schema = results_database_schema)
+cdm <- CDMConnector::cdmFromCon(con = db, 
+                                  cdmSchema = cdm_database_schema,
+                                  writeSchema = results_database_schema)
 
 # to check whether the DBI connection is correct, 
 # running the next line should give you a count of your person table
