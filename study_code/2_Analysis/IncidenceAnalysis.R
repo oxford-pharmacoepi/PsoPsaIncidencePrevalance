@@ -20,7 +20,7 @@ results[["inc"]] <- estimateIncidence(
   cdm = cdm,
   denominatorTable = "denominator",
   outcomeTable = "study_cohorts",
-  interval = "years",
+  interval = c("years", "overall"),
   outcomeWashout = Inf,
   repeatedEvents = FALSE
 )
@@ -29,7 +29,7 @@ results[["period_prev"]] <- estimatePeriodPrevalence(
   cdm = cdm,
   denominatorTable = "denominator",
   outcomeTable = "study_cohorts",
-  interval = "years",
+  interval = c("years", "overall"),
   completeDatabaseIntervals = TRUE
 )
 
@@ -37,5 +37,5 @@ results[["point_prev"]] <- estimatePointPrevalence(
   cdm = cdm,
   denominatorTable = "denominator",
   outcomeTable = "study_cohorts",
-  interval = "years"
+  interval = c("years", "overall"),
 )
