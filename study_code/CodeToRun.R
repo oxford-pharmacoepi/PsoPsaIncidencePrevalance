@@ -15,6 +15,8 @@ library(stringr)
 library(CDMConnector)
 library(CohortConstructor)
 library(CohortCharacteristics)
+library(OmopSketch)
+
 
 # database metadata and connection details -----
 # The name/ acronym for the database
