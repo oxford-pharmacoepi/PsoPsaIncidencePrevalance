@@ -4,6 +4,7 @@
 # remotes::install_github("darwin-eu/IncidencePrevalence")
 
 # load r packages
+library(CodelistGenerator)
 library(IncidencePrevalence)
 library(here)
 library(DBI)
