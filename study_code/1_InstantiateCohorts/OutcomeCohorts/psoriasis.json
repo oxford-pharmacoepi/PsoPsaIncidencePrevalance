@@ -1309,36 +1309,18 @@
     "CriteriaList": [
       {
         "ConditionOccurrence": {
-          "CodesetId": 5,
-          "OccurrenceStartDate": {
-            "Value": "2000-01-01",
-            "Extent": "2018-12-31",
-            "Op": "bt"
-          },
-          "Age": {
-            "Value": 18,
-            "Op": "gte"
-          }
+          "CodesetId": 5
         }
       },
       {
         "Observation": {
-          "CodesetId": 5,
-          "OccurrenceStartDate": {
-            "Value": "2000-01-01",
-            "Extent": "2018-12-31",
-            "Op": "bt"
-          },
-          "Age": {
-            "Value": 18,
-            "Op": "gte"
-          }
+          "CodesetId": 5
         }
       }
     ],
     "ObservationWindow": {
-      "PriorDays": 0,
-      "PostDays": 365
+      "PriorDays": 365,
+      "PostDays": 0
     },
     "PrimaryCriteriaLimit": {
       "Type": "First"
@@ -1352,14 +1334,48 @@
   },
   "InclusionRules": [
     {
-      "name": "No history of psoriatic arthritis ",
+      "name": "Age 18 to 80",
+      "expression": {
+        "Type": "ALL",
+        "CriteriaList": [],
+        "DemographicCriteriaList": [
+          {
+            "Age": {
+              "Value": 18,
+              "Extent": 80,
+              "Op": "bt"
+            }
+          }
+        ],
+        "Groups": []
+      }
+    },
+    {
+      "name": "Diagnosis between 2000-01-01 to 2022-01-01",
+      "expression": {
+        "Type": "ALL",
+        "CriteriaList": [],
+        "DemographicCriteriaList": [
+          {
+            "OccurrenceStartDate": {
+              "Value": "2000-01-01",
+              "Extent": "2022-01-01",
+              "Op": "bt"
+            }
+          }
+        ],
+        "Groups": []
+      }
+    },
+    {
+      "name": "No psoriasis in history",
       "expression": {
         "Type": "ALL",
         "CriteriaList": [
           {
             "Criteria": {
               "ConditionOccurrence": {
-                "CodesetId": 6
+                "CodesetId": 5
               }
             },
             "StartWindow": {
@@ -1368,7 +1384,7 @@
               },
               "End": {
                 "Days": 1,
-                "Coeff": 1
+                "Coeff": -1
               },
               "UseEventEnd": false
             },
@@ -1380,7 +1396,7 @@
           {
             "Criteria": {
               "Observation": {
-                "CodesetId": 6
+                "CodesetId": 5
               }
             },
             "StartWindow": {
@@ -1389,7 +1405,7 @@
               },
               "End": {
                 "Days": 1,
-                "Coeff": 1
+                "Coeff": -1
               },
               "UseEventEnd": false
             },
