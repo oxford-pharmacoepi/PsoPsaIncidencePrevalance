@@ -4,8 +4,6 @@
 # remotes::install_github("darwin-eu/IncidencePrevalence")
 
 # load r packages
-library(SqlRender)
-library(CirceR)
 library(IncidencePrevalence)
 library(here)
 library(DBI)
