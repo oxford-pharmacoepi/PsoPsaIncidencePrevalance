@@ -1,0 +1,20 @@
+INFO  [2024-05-27 08:36:39] INSTANTIATING STUDY COHORTS
+INFO  [2024-05-27 08:36:39] - getting outcome definitions
+INFO  [2024-05-27 08:36:39] - getting outcomes
+INFO  [2024-05-27 09:04:58] - got outcomes
+INFO  [2024-05-27 09:04:58] GOT STUDY COHORTS
+INFO  [2024-05-27 09:04:58] RUNNING INCIDENCE RATE ANALYSIS
+INFO  [2024-05-27 09:04:58] - Getting denominator: general population
+INFO  [2024-05-27 10:41:50] - Got denominator: general population
+INFO  [2024-05-27 10:41:50] - Getting incidence: study population
+INFO  [2024-05-27 11:38:22] - Got incidence: study population
+INFO  [2024-05-27 11:38:22] output inc attrition
+INFO  [2024-05-27 11:38:22] - Getting period prevalence: study population
+INFO  [2024-05-27 12:02:13] - Got period prevalence: study population
+INFO  [2024-05-27 12:02:14] output prev attrition
+INFO  [2024-05-27 12:02:14] - Getting point prevalence: study population
+INFO  [2024-05-27 12:24:56] - Got point prevalence: study population
+INFO  [2024-05-27 12:24:56] output pprev attrition
+INFO  [2024-05-27 12:24:56] INCIDENCE RATE ANALYSIS RAN
+INFO  [2024-05-27 12:24:56] SAVE Snapshot
+INFO  [2024-05-27 12:25:02] SAVE COHORT COUNTS

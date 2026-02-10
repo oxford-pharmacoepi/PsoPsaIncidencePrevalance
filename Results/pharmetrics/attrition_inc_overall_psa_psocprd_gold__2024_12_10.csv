@@ -1,0 +1,981 @@
+analysis_id,number_records,number_subjects,reason_id,reason,excluded_records,excluded_subjects,outcome_cohort_id,outcome_cohort_name,analysis_outcome_washout,analysis_repeated_events,analysis_interval,analysis_complete_database_intervals,denominator_cohort_id,analysis_min_cell_count,denominator_cohort_name,denominator_age_group,denominator_sex,denominator_days_prior_observation,denominator_start_date,denominator_end_date,denominator_target_cohort_definition_id,denominator_target_cohort_name,cdm_name
+1,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,76697,76697,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",7836,7836,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,76802,76697,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,76688,76688,12,Excluded due to prior event (do not pass outcome washout during study period),114,9,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+1,76688,76688,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,7739,7739,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33094,33094,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,7740,7739,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,7739,7739,12,Excluded due to prior event (do not pass outcome washout during study period),<5,0,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+10,7739,7739,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,10214,10214,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33486,33486,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,10214,10214,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,10214,10214,12,Excluded due to prior event (do not pass outcome washout during study period),0,0,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+11,10214,10214,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,8257,8257,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",35443,35443,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,8257,8257,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,8257,8257,12,Excluded due to prior event (do not pass outcome washout during study period),0,0,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+12,8257,8257,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,26599,26599,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",57934,57934,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,26617,26599,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,26597,26597,12,Excluded due to prior event (do not pass outcome washout during study period),20,<5,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+13,26597,26597,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,22630,22630,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",61903,61903,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,22648,22630,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,22625,22625,12,Excluded due to prior event (do not pass outcome washout during study period),23,5,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+14,22625,22625,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,12933,12933,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",27900,27900,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,12944,12933,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,12931,12931,12,Excluded due to prior event (do not pass outcome washout during study period),13,<5,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+15,12931,12931,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,11099,11099,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",29734,29734,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,11110,11099,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,11095,11095,12,Excluded due to prior event (do not pass outcome washout during study period),15,<5,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+16,11095,11095,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,13666,13666,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",30034,30034,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,13673,13666,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,13666,13666,12,Excluded due to prior event (do not pass outcome washout during study period),7,0,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+17,13666,13666,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,11531,11531,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32169,32169,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,11538,11531,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,11530,11530,12,Excluded due to prior event (do not pass outcome washout during study period),8,<5,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+18,11530,11530,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,23251,23251,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",61282,61282,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,23293,23251,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,23238,23238,12,Excluded due to prior event (do not pass outcome washout during study period),55,13,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+19,23238,23238,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,67539,67539,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",16994,16994,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,67643,67539,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,67517,67517,12,Excluded due to prior event (do not pass outcome washout during study period),126,22,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+2,67517,67517,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,20991,20991,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",63542,63542,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,21032,20991,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,20975,20975,12,Excluded due to prior event (do not pass outcome washout during study period),57,16,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+20,20975,20975,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,11969,11969,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",28864,28864,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,11992,11969,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,11962,11962,12,Excluded due to prior event (do not pass outcome washout during study period),30,7,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+21,11962,11962,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,10817,10817,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",30016,30016,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,10839,10817,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,10809,10809,12,Excluded due to prior event (do not pass outcome washout during study period),30,8,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+22,10809,10809,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,11282,11282,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32418,32418,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,11301,11282,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,11276,11276,12,Excluded due to prior event (do not pass outcome washout during study period),25,6,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+23,11276,11276,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,10174,10174,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33526,33526,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,10193,10174,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,10166,10166,12,Excluded due to prior event (do not pass outcome washout during study period),27,8,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+24,10166,10166,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,20313,20313,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",64220,64220,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,20365,20313,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,20287,20287,12,Excluded due to prior event (do not pass outcome washout during study period),78,26,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+25,20287,20287,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,18749,18749,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",65784,65784,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,18801,18749,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,18718,18718,12,Excluded due to prior event (do not pass outcome washout during study period),83,31,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+26,18718,18718,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,10480,10480,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",30353,30353,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,10509,10480,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,10465,10465,12,Excluded due to prior event (do not pass outcome washout during study period),44,15,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+27,10465,10465,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,9683,9683,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",31150,31150,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,9712,9683,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,9666,9666,12,Excluded due to prior event (do not pass outcome washout during study period),46,17,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+28,9666,9666,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,9833,9833,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33867,33867,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,9856,9833,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,9822,9822,12,Excluded due to prior event (do not pass outcome washout during study period),34,11,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+29,9822,9822,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,36930,36930,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",3903,3903,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,36988,36930,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,36923,36923,12,Excluded due to prior event (do not pass outcome washout during study period),65,7,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+3,36923,36923,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,9066,9066,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",34634,34634,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,9089,9066,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,9052,9052,12,Excluded due to prior event (do not pass outcome washout during study period),37,14,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+30,9052,9052,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,16915,16915,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",67618,67618,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,16962,16915,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,16884,16884,12,Excluded due to prior event (do not pass outcome washout during study period),78,31,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+31,16884,16884,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,15861,15861,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",68672,68672,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,15907,15861,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,15829,15829,12,Excluded due to prior event (do not pass outcome washout during study period),78,32,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+32,15829,15829,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,8521,8521,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32312,32312,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,8547,8521,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,8503,8503,12,Excluded due to prior event (do not pass outcome washout during study period),44,18,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+33,8503,8503,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,8010,8010,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32823,32823,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,8036,8010,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,7992,7992,12,Excluded due to prior event (do not pass outcome washout during study period),44,18,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+34,7992,7992,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,8394,8394,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",35306,35306,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,8415,8394,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,8381,8381,12,Excluded due to prior event (do not pass outcome washout during study period),34,13,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+35,8381,8381,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,7851,7851,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",35849,35849,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,7871,7851,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,7837,7837,12,Excluded due to prior event (do not pass outcome washout during study period),34,14,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+36,7837,7837,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,18457,18457,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",66076,66076,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,18480,18457,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,18442,18442,12,Excluded due to prior event (do not pass outcome washout during study period),38,15,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+37,18442,18442,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,16786,16786,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",67747,67747,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,16809,16786,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,16771,16771,12,Excluded due to prior event (do not pass outcome washout during study period),38,15,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+38,16771,16771,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,8308,8308,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32525,32525,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,8322,8308,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,8297,8297,12,Excluded due to prior event (do not pass outcome washout during study period),25,11,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+39,8297,8297,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,33001,33001,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",7832,7832,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,33059,33001,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,32988,32988,12,Excluded due to prior event (do not pass outcome washout during study period),71,13,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+4,32988,32988,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,7633,7633,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33200,33200,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,7647,7633,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,7622,7622,12,Excluded due to prior event (do not pass outcome washout during study period),25,11,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+40,7622,7622,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,10149,10149,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33551,33551,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,10158,10149,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,10145,10145,12,Excluded due to prior event (do not pass outcome washout during study period),13,<5,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+41,10145,10145,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,9153,9153,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",34547,34547,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,9162,9153,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,9149,9149,12,Excluded due to prior event (do not pass outcome washout during study period),13,<5,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+42,9149,9149,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,76697,76697,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",7836,7836,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,78296,76697,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,76432,76432,12,Excluded due to prior event (do not pass outcome washout during study period),1864,265,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+43,76432,76432,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,1,5,denominator_cohort_1,18 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,67539,67539,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",16994,16994,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,69108,67539,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,67013,67013,12,Excluded due to prior event (do not pass outcome washout during study period),2095,526,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+44,67013,67013,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,2,5,denominator_cohort_2,18 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,36930,36930,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",3903,3903,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,37696,36930,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,36809,36809,12,Excluded due to prior event (do not pass outcome washout during study period),887,121,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+45,36809,36809,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,3,5,denominator_cohort_3,18 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,33001,33001,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",7832,7832,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,33756,33001,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,32748,32748,12,Excluded due to prior event (do not pass outcome washout during study period),1008,253,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+46,32748,32748,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,4,5,denominator_cohort_4,18 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,39767,39767,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",3933,3933,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,40600,39767,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,39623,39623,12,Excluded due to prior event (do not pass outcome washout during study period),977,144,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+47,39623,39623,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,34538,34538,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",9162,9162,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,35352,34538,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,34265,34265,12,Excluded due to prior event (do not pass outcome washout during study period),1087,273,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+48,34265,34265,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,19162,19162,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",65371,65371,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,19414,19162,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,19051,19051,12,Excluded due to prior event (do not pass outcome washout during study period),363,111,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+49,19051,19051,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,39767,39767,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",3933,3933,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,39814,39767,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,39765,39765,12,Excluded due to prior event (do not pass outcome washout during study period),49,<5,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+5,39765,39765,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,5,5,denominator_cohort_5,18 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,15996,15996,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",68537,68537,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,16235,15996,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,15863,15863,12,Excluded due to prior event (do not pass outcome washout during study period),372,133,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+50,15863,15863,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,8948,8948,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",31885,31885,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,9048,8948,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,8903,8903,12,Excluded due to prior event (do not pass outcome washout during study period),145,45,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+51,8903,8903,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,7739,7739,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33094,33094,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,7835,7739,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,7687,7687,12,Excluded due to prior event (do not pass outcome washout during study period),148,52,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+52,7687,7687,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,10,5,denominator_cohort_10,18 to 24,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,10214,10214,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33486,33486,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,10366,10214,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,10148,10148,12,Excluded due to prior event (do not pass outcome washout during study period),218,66,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+53,10148,10148,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,11,5,denominator_cohort_11,18 to 24,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,8257,8257,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",35443,35443,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,8400,8257,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,8176,8176,12,Excluded due to prior event (do not pass outcome washout during study period),224,81,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+54,8176,8176,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,12,5,denominator_cohort_12,18 to 24,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,26599,26599,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",57934,57934,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,27019,26599,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,26422,26422,12,Excluded due to prior event (do not pass outcome washout during study period),597,177,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+55,26422,26422,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,13,5,denominator_cohort_13,25 to 34,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,22630,22630,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",61903,61903,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,23037,22630,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,22391,22391,12,Excluded due to prior event (do not pass outcome washout during study period),646,239,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+56,22391,22391,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,14,5,denominator_cohort_14,25 to 34,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,12933,12933,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",27900,27900,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,13113,12933,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,12855,12855,12,Excluded due to prior event (do not pass outcome washout during study period),258,78,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+57,12855,12855,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,15,5,denominator_cohort_15,25 to 34,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,11099,11099,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",29734,29734,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,11274,11099,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,10992,10992,12,Excluded due to prior event (do not pass outcome washout during study period),282,107,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+58,10992,10992,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,16,5,denominator_cohort_16,25 to 34,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,13666,13666,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",30034,30034,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,13906,13666,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,13567,13567,12,Excluded due to prior event (do not pass outcome washout during study period),339,99,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+59,13567,13567,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,17,5,denominator_cohort_17,25 to 34,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,43700,43700,8,Not Female,40833,40833,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,34538,34538,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",9162,9162,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,34584,34538,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,34529,34529,12,Excluded due to prior event (do not pass outcome washout during study period),55,9,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+6,34529,34529,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,6,5,denominator_cohort_6,18 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,11531,11531,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32169,32169,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,11763,11531,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,11399,11399,12,Excluded due to prior event (do not pass outcome washout during study period),364,132,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+60,11399,11399,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,18,5,denominator_cohort_18,25 to 34,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,23251,23251,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",61282,61282,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,23745,23251,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,23021,23021,12,Excluded due to prior event (do not pass outcome washout during study period),724,230,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+61,23021,23021,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,19,5,denominator_cohort_19,35 to 44,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,20991,20991,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",63542,63542,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,21478,20991,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,20693,20693,12,Excluded due to prior event (do not pass outcome washout during study period),785,298,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+62,20693,20693,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,20,5,denominator_cohort_20,35 to 44,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,11969,11969,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",28864,28864,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,12225,11969,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,11864,11864,12,Excluded due to prior event (do not pass outcome washout during study period),361,105,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+63,11864,11864,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,21,5,denominator_cohort_21,35 to 44,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,10817,10817,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",30016,30016,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,11068,10817,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,10673,10673,12,Excluded due to prior event (do not pass outcome washout during study period),395,144,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+64,10673,10673,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,22,5,denominator_cohort_22,35 to 44,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,11282,11282,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32418,32418,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,11520,11282,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,11157,11157,12,Excluded due to prior event (do not pass outcome washout during study period),363,125,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+65,11157,11157,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,23,5,denominator_cohort_23,35 to 44,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,10174,10174,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33526,33526,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,10410,10174,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,10020,10020,12,Excluded due to prior event (do not pass outcome washout during study period),390,154,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+66,10020,10020,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,24,5,denominator_cohort_24,35 to 44,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,20313,20313,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",64220,64220,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,20809,20313,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,20048,20048,12,Excluded due to prior event (do not pass outcome washout during study period),761,265,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+67,20048,20048,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,25,5,denominator_cohort_25,45 to 54,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,18749,18749,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",65784,65784,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,19242,18749,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,18441,18441,12,Excluded due to prior event (do not pass outcome washout during study period),801,308,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+68,18441,18441,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,26,5,denominator_cohort_26,45 to 54,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,10480,10480,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",30353,30353,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,10740,10480,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,10341,10341,12,Excluded due to prior event (do not pass outcome washout during study period),399,139,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+69,10341,10341,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,27,5,denominator_cohort_27,45 to 54,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,19162,19162,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",65371,65371,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,19163,19162,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,19162,19162,12,Excluded due to prior event (do not pass outcome washout during study period),<5,0,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+7,19162,19162,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,7,5,denominator_cohort_7,18 to 24,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,9683,9683,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",31150,31150,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,9940,9683,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,9523,9523,12,Excluded due to prior event (do not pass outcome washout during study period),417,160,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+70,9523,9523,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,28,5,denominator_cohort_28,45 to 54,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,9833,9833,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33867,33867,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,10069,9833,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,9707,9707,12,Excluded due to prior event (do not pass outcome washout during study period),362,126,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+71,9707,9707,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,29,5,denominator_cohort_29,45 to 54,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,9066,9066,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",34634,34634,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,9302,9066,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,8918,8918,12,Excluded due to prior event (do not pass outcome washout during study period),384,148,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+72,8918,8918,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,30,5,denominator_cohort_30,45 to 54,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,16915,16915,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",67618,67618,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,17379,16915,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,16656,16656,12,Excluded due to prior event (do not pass outcome washout during study period),723,259,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+73,16656,16656,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,31,5,denominator_cohort_31,55 to 64,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,15861,15861,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",68672,68672,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,16321,15861,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,15581,15581,12,Excluded due to prior event (do not pass outcome washout during study period),740,280,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+74,15581,15581,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,32,5,denominator_cohort_32,55 to 64,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,8521,8521,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32312,32312,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,8748,8521,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,8393,8393,12,Excluded due to prior event (do not pass outcome washout during study period),355,128,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+75,8393,8393,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,33,5,denominator_cohort_33,55 to 64,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,8010,8010,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32823,32823,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,8235,8010,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,7869,7869,12,Excluded due to prior event (do not pass outcome washout during study period),366,141,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+76,7869,7869,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,34,5,denominator_cohort_34,55 to 64,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,8394,8394,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",35306,35306,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,8631,8394,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,8263,8263,12,Excluded due to prior event (do not pass outcome washout during study period),368,131,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+77,8263,8263,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,35,5,denominator_cohort_35,55 to 64,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,7851,7851,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",35849,35849,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,8086,7851,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,7712,7712,12,Excluded due to prior event (do not pass outcome washout during study period),374,139,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+78,7712,7712,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,36,5,denominator_cohort_36,55 to 64,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,18457,18457,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",66076,66076,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,18947,18457,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,18219,18219,12,Excluded due to prior event (do not pass outcome washout during study period),728,238,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+79,18219,18219,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,37,5,denominator_cohort_37,65 to 150,Both,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,15996,15996,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",68537,68537,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,15997,15996,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,15996,15996,12,Excluded due to prior event (do not pass outcome washout during study period),<5,0,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+8,15996,15996,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,8,5,denominator_cohort_8,18 to 24,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,16786,16786,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",67747,67747,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,17271,16786,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,16517,16517,12,Excluded due to prior event (do not pass outcome washout during study period),754,269,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+80,16517,16517,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,38,5,denominator_cohort_38,65 to 150,Both,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,8308,8308,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",32525,32525,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,8548,8308,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,8186,8186,12,Excluded due to prior event (do not pass outcome washout during study period),362,122,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+81,8186,8186,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,39,5,denominator_cohort_39,65 to 150,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,40833,40833,8,Not Male,43700,43700,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,7633,7633,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33200,33200,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,7871,7633,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,7498,7498,12,Excluded due to prior event (do not pass outcome washout during study period),373,135,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+82,7498,7498,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,40,5,denominator_cohort_40,65 to 150,Male,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,10149,10149,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",33551,33551,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,10399,10149,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,10033,10033,12,Excluded due to prior event (do not pass outcome washout during study period),366,116,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+83,10033,10033,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,41,5,denominator_cohort_41,65 to 150,Female,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,100000,100000,1,Starting population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,100000,100000,2,Missing year of birth,0,0,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,100000,100000,3,Missing sex,0,0,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,84533,84533,5,No observation time available during study period,6454,6454,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,43700,43700,8,Not Female,40833,40833,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,9153,9153,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",34547,34547,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,9400,9153,11,Starting analysis population,NA,NA,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,9019,9019,12,Excluded due to prior event (do not pass outcome washout during study period),381,134,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+84,9019,9019,14,Not observed during the complete database interval,0,0,2,psoriasis,inf,FALSE,overall,TRUE,42,5,denominator_cohort_42,65 to 150,Female,365,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,100000,100000,1,Starting population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,100000,100000,2,Missing year of birth,0,0,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,100000,100000,3,Missing sex,0,0,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,90987,90987,4,Cannot satisfy age criteria during the study period based on year of birth,9013,9013,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,84533,84533,5,No observation time available during study period,6454,6454,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,84533,84533,6,Doesn't satisfy age criteria during the study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,84533,84533,7,Prior history requirement not fulfilled during study period,0,0,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,40833,40833,8,Not Male,43700,43700,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,8948,8948,10,"No observation time available after applying age, prior observation and, if applicable, target criteria",31885,31885,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,8949,8948,11,Starting analysis population,NA,NA,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,8948,8948,12,Excluded due to prior event (do not pass outcome washout during study period),<5,0,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold
+9,8948,8948,14,Not observed during the complete database interval,0,0,1,psa_specific,inf,FALSE,overall,TRUE,9,5,denominator_cohort_9,18 to 24,Male,0,2000-01-01,2024-01-01,NA,NA,cprd_gold

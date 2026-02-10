@@ -1,0 +1,53 @@
+INFO  [2024-05-27 13:24:07] INSTANTIATING STUDY COHORTS
+INFO  [2024-05-27 13:24:07] - getting outcome definitions
+INFO  [2024-05-27 13:24:07] - getting outcomes
+INFO  [2024-05-27 14:51:57] - got outcomes
+INFO  [2024-05-27 14:51:57] GOT STUDY COHORTS
+INFO  [2024-05-27 14:51:57] RUNNING INCIDENCE RATE ANALYSIS
+INFO  [2024-05-27 14:51:57] - Getting denominator: general population
+INFO  [2024-05-27 17:21:21] - Got denominator: general population
+INFO  [2024-05-27 17:21:21] - Getting incidence: study population
+INFO  [2024-05-27 18:21:55] - Got incidence: study population
+INFO  [2024-05-27 18:21:56] output inc attrition
+INFO  [2024-05-27 18:21:56] - Getting period prevalence: study population
+INFO  [2024-05-27 18:47:34] - Got period prevalence: study population
+INFO  [2024-05-27 18:47:34] output prev attrition
+INFO  [2024-05-27 18:47:34] - Getting point prevalence: study population
+INFO  [2024-05-27 19:12:53] - Got point prevalence: study population
+INFO  [2024-05-27 19:12:53] output pprev attrition
+INFO  [2024-05-27 19:12:53] INCIDENCE RATE ANALYSIS RAN
+INFO  [2024-05-27 19:12:53] SAVE Snapshot
+INFO  [2024-05-27 19:17:36] SAVE COHORT COUNTS
+INFO  [2024-12-10 10:05:59] INSTANTIATING STUDY COHORTS
+INFO  [2024-12-10 10:05:59] - getting outcome definitions
+INFO  [2024-12-10 10:06:00] - getting outcomes
+INFO  [2024-12-10 10:07:22] INSTANTIATING STUDY COHORTS
+INFO  [2024-12-10 10:07:22] - getting outcome definitions
+INFO  [2024-12-10 10:07:22] - getting outcomes
+INFO  [2024-12-10 10:08:15] - got outcomes
+INFO  [2024-12-10 10:08:15] GOT STUDY COHORTS
+INFO  [2024-12-10 10:30:29] - Getting denominator: general population
+INFO  [2024-12-10 10:33:49] - Getting denominator: general population
+INFO  [2024-12-10 10:35:38] - Got denominator: general population
+INFO  [2024-12-10 10:50:17] - Getting incidence: study population
+INFO  [2024-12-10 10:53:32] - Got incidence: study population
+INFO  [2024-12-10 10:53:32] output inc attrition
+INFO  [2024-12-10 11:52:41] INSTANTIATING STUDY COHORTS
+INFO  [2024-12-10 11:52:41] - getting outcome definitions
+INFO  [2024-12-10 11:52:41] - getting outcomes
+INFO  [2024-12-10 11:54:12] INSTANTIATING STUDY COHORTS
+INFO  [2024-12-10 11:54:12] - getting outcome definitions
+INFO  [2024-12-10 11:54:12] - getting outcomes
+INFO  [2024-12-10 11:54:49] - got outcomes
+INFO  [2024-12-10 11:54:49] GOT STUDY COHORTS
+INFO  [2024-12-10 11:54:49] RUNNING INCIDENCE RATE ANALYSIS
+INFO  [2024-12-10 11:54:49] - Getting denominator: general population
+INFO  [2024-12-10 11:57:00] - Got denominator: general population
+INFO  [2024-12-10 11:57:00] - Getting incidence: study population
+INFO  [2024-12-10 11:59:19] - Got incidence: study population
+INFO  [2024-12-10 11:59:19] output inc attrition
+INFO  [2024-12-10 11:59:19] - Getting incidence: study population
+INFO  [2024-12-10 12:03:08] - Got incidence: study population
+INFO  [2024-12-10 12:03:08] output inc attrition
+INFO  [2024-12-10 12:03:08] INCIDENCE RATE ANALYSIS RAN
+INFO  [2024-12-10 12:03:08] RUNNING CHARACTERISTICS
