@@ -27,3 +27,4 @@ cli::cli_inform('EXPORTING RESULS')
 exportSummarisedResult(results, minCellCount = 5,
                        path = here("results"))
 cli::cli_inform('STUDY FINISHED - CSV IN RESULTS FOLDER')
+
