@@ -1,6 +1,6 @@
 # Load packages ------
 
-# renv::restore()
+renv::restore()
 
 # load r packages
 library(CodelistGenerator)
@@ -16,13 +16,15 @@ library(CDMConnector)
 library(CohortConstructor)
 library(CohortCharacteristics)
 library(OmopSketch)
+#library(EpiStandard)
+library(PatientProfiles)
 
 
 # database metadata and connection details -----
 # The name/ acronym for the database
-#db_name<-"CPRD"
+db_name<-"CPRD"
 #db_name<-"THIN_be"
-db_name<-"THIN_es"
+#db_name<-"THIN_es"
 #db_name<-"THIN_it"
 #db_name<-"THIN_ro"
 #db_name<-"THIN_uk"
@@ -42,7 +44,7 @@ port<-Sys.getenv("DB_PORT")
 host<-Sys.getenv("DB_HOST") 
 #server_dbi<-Sys.getenv("DB_SERVER_cdm_aurum_202106_dbi")
 #server_dbi<-Sys.getenv("DBI_THIN_be")
-server_dbi <-Sys.getenv("DBI_THIN_es")
+#server_dbi <-Sys.getenv("DBI_THIN_es")
 #server_dbi <-Sys.getenv("DBI_THIN_it")
 #server_dbi <-Sys.getenv("DBI_THIN_ro")
 #server_dbi <-Sys.getenv("DBI_THIN_uk")
@@ -75,7 +77,8 @@ results_database_schema<-"results"
 cdm <- CDMConnector::cdmFromCon(con = db, 
                                 cdmName = db_name,
                                   cdmSchema = cdm_database_schema,
-                                  writeSchema = results_database_schema)
+                                  writeSchema = results_database_schema, 
+                                writePrefix = "av")
 
 # to check whether the DBI connection is correct, 
 # running the next line should give you a count of your person table
@@ -84,4 +87,4 @@ cdm$person %>%
 
 # Run the study ------
 source(here("RunStudy.R"))
-
+cdmDisconnect(cdm)

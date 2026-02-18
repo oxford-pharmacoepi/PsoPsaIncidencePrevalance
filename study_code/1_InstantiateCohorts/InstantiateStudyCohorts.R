@@ -1,12 +1,43 @@
-
+##Code to add the psa_general cohort to the characterisation
 
 codes <- importCodelist(here::here("1_InstantiateCohorts", "OutcomeCohorts"), "csv")
 
-cdm$study_cohorts <- conceptCohort(cdm, codes, "study_cohorts") |> 
+codes_inc = codes[names(codes) != "psa_general"]
+
+#Incidence/Prevalence cohorts
+cdm$incprev_cohorts <- conceptCohort(cdm, conceptSet =codes_inc,  
+                                   name = "incprev_cohorts") |> 
+  requireAge(ageRange = c(18, 150)) |> 
+  exitAtObservationEnd()
+
+
+#Incident users (for Characterisation cohorts, survival etc).
+cdm$charact_cohorts <- conceptCohort(cdm, conceptSet = codes, 
+                                   name = "charact_cohorts") |> 
   requireIsFirstEntry() |> 
   requireAge(ageRange = c(18, 150)) |> 
-  exitAtObservationEnd() 
+  requirePriorObservation(indexDate = "cohort_start_date",
+                          minPriorObservation = 365) |> 
+  exitAtObservationEnd()
 
-cdm$study_cohorts_char <- cdm$study_cohorts |> 
-  requireInDateRange(dateRange = study_period,
-                     name = "study_cohorts_char")
+
+
+
+cdm <- bind(cdm$study_cohorts, cdm$psa_general, name = "study_cohorts_char")
+
+
+cdm$study_cohorts_char <- cdm$study_cohorts_char |> 
+  requireInDateRange(dateRange = study_period)
+
+
+#individuals were required to have at least 365 days of continuous registration prior to cohort entry
+
+
+
+
+
+#cdm$cohort
+#settings(cdm$cohort)
+#attrition(cdm$cohort)
+#cohortCount(cdm$cohort)
+#attr(cdm$cohort, "cohort_codelist")
