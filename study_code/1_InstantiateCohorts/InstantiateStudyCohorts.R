@@ -13,19 +13,19 @@ codes_inc = codes[names(codes) != "psa_general"]
 
 
 #Incidence/Prevalence cohorts
-cdm$incprev_cohorts <- conceptCohort(cdm, conceptSet =codes_inc,  
-                                   name = "incprev_cohorts") |> 
-  requireAge(ageRange = c(18, 150)) |> 
+cdm$incprev_cohorts <- conceptCohort(cdm, conceptSet =codes_inc,
+                                   name = "incprev_cohorts") |>
+  requireAge(ageRange = c(18, 150)) |>
   exitAtObservationEnd()
 
 
 #Incident users (for Characterisation cohorts, survival etc).
-cdm$charact_cohorts <- conceptCohort(cdm, conceptSet = codes, 
-                                   name = "charact_cohorts") |> 
-  requireIsFirstEntry() |> 
-  requireAge(ageRange = c(18, 150)) |> 
+cdm$charact_cohorts <- conceptCohort(cdm, conceptSet = codes,
+                                   name = "charact_cohorts") |>
+  requireIsFirstEntry() |>
+  requireAge(ageRange = c(18, 150)) |>
   requirePriorObservation(indexDate = "cohort_start_date",
-                          minPriorObservation = 365) |> 
+                          minPriorObservation = 365) |>
   exitAtObservationEnd() |>
   requireInDateRange(dateRange = study_period)
 
@@ -34,16 +34,16 @@ cdm$charact_cohorts <- conceptCohort(cdm, conceptSet = codes,
 #Comorbidities cohorts
 como_codes =  importCodelist(here::here("1_InstantiateCohorts", "Comorbidites"), "csv")
 
-cdm$com_cohort <- conceptCohort(cdm, conceptSet = como_codes, 
+cdm$com_cohort <- conceptCohort(cdm, conceptSet = como_codes,
                                      name = "com_cohort")
 
 
 #Medication cohorts
-medication_codes=  importCodelist(here::here("1_InstantiateCohorts", "Medications"), "json")
+medication_codes <- importCodelist(here::here("1_InstantiateCohorts", "Medications"), "json")
 
 cdm$med_cohort <- conceptCohort(
-  cdm, 
-  conceptSet = medication_codes, 
+  cdm,
+  conceptSet = medication_codes,
   name = "med_cohort"
 )
 

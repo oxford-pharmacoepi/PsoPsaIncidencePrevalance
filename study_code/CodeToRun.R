@@ -19,6 +19,7 @@ library(OmopSketch)
 library(EpiStandard)
 library(PatientProfiles)
 library(omopgenerics)
+library(CohortSurvival)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
@@ -42,15 +43,15 @@ user<-Sys.getenv("DB_USER")
 password<- Sys.getenv("DB_PASSWORD")
 port<- Sys.getenv("DB_PORT")
 host<- Sys.getenv("DB_HOST")
-server_dbi<-"cdm_gold_202507"
+server_dbi<-"cdm_gold_202501"
 #server_dbi<-Sys.getenv("DBI_THIN_be")
 #server_dbi <-Sys.getenv("DBI_THIN_es")
 #server_dbi <-Sys.getenv("DBI_THIN_it")
 #server_dbi <-Sys.getenv("DBI_THIN_ro")
 #server_dbi <-Sys.getenv("DBI_THIN_uk")
 #server_dbi <-Sys.getenv("DBI_THIN_fr")
-  
-  
+
+
 # Specify cdm_reference via DBI connection details -----
 # In this study we also use the DBI package to connect to the database
 # set up the dbConnect details below (see https://dbi.r-dbi.org/articles/dbi for more details)
@@ -58,10 +59,10 @@ server_dbi<-"cdm_gold_202507"
 db <- dbConnect(RPostgres::Postgres(),
                 dbname = server_dbi,
                 port = port,
-                host = host, 
-                user = user, 
+                host = host,
+                user = user,
                 password = password)
-# eg for postgres 
+# eg for postgres
 # db <- dbConnect(RPostgres::Postgres(), dbname = server_dbi, port = port, host = host, user = user,
 #                 password = password)
 
@@ -70,19 +71,19 @@ db <- dbConnect(RPostgres::Postgres(),
 # The name of the schema that contains the OMOP CDM with patient-level data
 cdm_database_schema<-"public_100k"
 
-# The name of the schema where results tables will be created 
+# The name of the schema where results tables will be created
 results_database_schema<-"results"
 
 # create cdm reference ----
-cdm <- CDMConnector::cdmFromCon(con = db, 
+cdm <- CDMConnector::cdmFromCon(con = db,
                                 cdmName = db_name,
                                   cdmSchema = cdm_database_schema,
-                                  writeSchema = results_database_schema, 
+                                  writeSchema = results_database_schema,
                                 writePrefix = "av")
 
-# to check whether the DBI connection is correct, 
+# to check whether the DBI connection is correct,
 # running the next line should give you a count of your person table
-cdm$person %>% 
+cdm$person %>%
   tally()
 
 # Run the study ------
