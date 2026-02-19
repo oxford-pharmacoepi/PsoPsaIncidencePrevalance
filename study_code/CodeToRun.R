@@ -16,13 +16,13 @@ library(CDMConnector)
 library(CohortConstructor)
 library(CohortCharacteristics)
 library(OmopSketch)
-#library(EpiStandard)
+library(EpiStandard)
 library(PatientProfiles)
-
+library(omopgenerics)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
-db_name<-"CPRD"
+db_name<-"cdm_gold_202507"
 #db_name<-"THIN_be"
 #db_name<-"THIN_es"
 #db_name<-"THIN_it"
@@ -40,9 +40,9 @@ db_name<-"CPRD"
 # connect to database
 user<-Sys.getenv("DB_USER")
 password<- Sys.getenv("DB_PASSWORD")
-port<-Sys.getenv("DB_PORT") 
-host<-Sys.getenv("DB_HOST") 
-#server_dbi<-Sys.getenv("DB_SERVER_cdm_aurum_202106_dbi")
+port<- Sys.getenv("DB_PORT")
+host<- Sys.getenv("DB_HOST")
+server_dbi<-"cdm_gold_202507"
 #server_dbi<-Sys.getenv("DBI_THIN_be")
 #server_dbi <-Sys.getenv("DBI_THIN_es")
 #server_dbi <-Sys.getenv("DBI_THIN_it")
@@ -68,7 +68,7 @@ db <- dbConnect(RPostgres::Postgres(),
 
 # Set database details -----
 # The name of the schema that contains the OMOP CDM with patient-level data
-cdm_database_schema<-"public"
+cdm_database_schema<-"public_100k"
 
 # The name of the schema where results tables will be created 
 results_database_schema<-"results"

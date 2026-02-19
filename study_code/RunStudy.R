@@ -10,17 +10,21 @@ cli::cli_inform("GOT STUDY COHORTS")
 results <- list()
 results[["snapshot"]] <- summariseOmopSnapshot(cdm)
 results[["code_use"]] <- summariseCohortCodeUse(cdm, 
-                                                cohortTable = "study_cohorts")
+                                                cohortTable = "charact_cohorts")
+
+
+
+# Run incidence rate analysis ----
+cli::cli_inform('RUNNING INCIDENCE RATE AND PREVALENCE')
+source(here("2_Analysis","IncidenceAnalysis.R"))
+cli::cli_inform('FINISHED INCIDENCE RATE AND PREVALENCE')
+
 
 # Run characterisation  ----
 cli::cli_inform('RUNNING CHARACTERISATION')
 source(here("2_Analysis","Characterisation.R"))
 cli::cli_inform('FINISHED CHARACTERISATION')
 
-# Run incidence rate analysis ----
-cli::cli_inform('RUNNING INCIDENCE RATE AND PREVALENCE')
-source(here("2_Analysis","IncidenceAnalysis.R"))
-cli::cli_inform('FINISHED INCIDENCE RATE AND PREVALENCE')
 
 # Combine and export results ----
 cli::cli_inform('EXPORTING RESULS')
