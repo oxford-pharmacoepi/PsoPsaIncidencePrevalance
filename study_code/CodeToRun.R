@@ -43,7 +43,7 @@ user<-Sys.getenv("DB_USER")
 password<- Sys.getenv("DB_PASSWORD")
 port<- Sys.getenv("DB_PORT")
 host<- Sys.getenv("DB_HOST")
-server_dbi<-"cdm_gold_202501"
+server_dbi<-"cdm_gold_202507"
 #server_dbi<-Sys.getenv("DBI_THIN_be")
 #server_dbi <-Sys.getenv("DBI_THIN_es")
 #server_dbi <-Sys.getenv("DBI_THIN_it")
