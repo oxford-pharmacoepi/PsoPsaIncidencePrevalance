@@ -2,11 +2,15 @@
 resultList <- list(
   summarise_omop_snapshot = list(result_type = "summarise_omop_snapshot"),
   cohort_code_use = list(result_type = "cohort_code_use"),
+  summarise_cohort_overlap = list(result_type = "summarise_cohort_overlap"),
+  summarise_cohort_attrition = list(result_type = "summarise_cohort_attrition"),
+  summarise_cohort_timing = list(result_type = "summarise_cohort_timing"),
   summarise_characteristics = list(result_type = "summarise_characteristics"),
   incidence = list(result_type = "incidence"),
   incidence_attrition = list(result_type = "incidence_attrition"),
   prevalence = list(result_type = "prevalence"),
-  prevalence_attrition = list(result_type = "prevalence_attrition")
+  prevalence_attrition = list(result_type = "prevalence_attrition"),
+  survival = list(result_type = c("survival_summary", "survival_estimates", "survival_events", "survival_attrition"))
 )
 
 source(file.path(getwd(), "functions.R"))

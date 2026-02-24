@@ -76,4 +76,4 @@ defaults:
       body:
         background_color: transparent
         border_color: grey200
-path: /home/AD_NDORMS/eburn/PsoPsaIncidencePrevalance/study_code/renv/library/linux-ubuntu-noble/R-4.4/x86_64-pc-linux-gnu/visOmopResults/brand/default.yml
+path: /Users/orms1215/Library/R/arm64/4.5/library/visOmopResults/brand/default.yml
