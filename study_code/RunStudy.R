@@ -1,5 +1,12 @@
 
-study_period <- c(as.Date("2012-01-01"), as.Date(NA))
+study_period <- c(as.Date("2012-01-01"), as.Date("2026-12-31"))
+#if (db_name == "THIN_be"){
+  study_period <- c(as.Date("2012-01-01"), as.Date("2026-12-31"))
+}
+#if (db_name == "THIN_be"){
+  study_period <- c(as.Date("2012-01-01"), as.Date("2026-12-31"))
+}
+
 
 # instantiate study cohorts ----
 cli::cli_inform("INSTANTIATING STUDY COHORTS")
@@ -9,7 +16,7 @@ cli::cli_inform("GOT STUDY COHORTS")
 # general results ----
 results <- list()
 results[["snapshot"]] <- summariseOmopSnapshot(cdm)
-results[["code_use"]] <- summariseCohortCodeUse(cdm, 
+results[["code_use"]] <- summariseCohortCodeUse(cdm,
                                                 cohortTable = "charact_cohorts")
 
 
