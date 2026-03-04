@@ -1,10 +1,19 @@
 
 study_period <- c(as.Date("2012-01-01"), as.Date("2026-12-31"))
-#if (db_name == "THIN_be"){
-  study_period <- c(as.Date("2012-01-01"), as.Date("2026-12-31"))
+if (db_name == "THIN_be"){
+  study_period <- c(as.Date("2012-01-01"), as.Date("2022-12-31"))
 }
-#if (db_name == "THIN_be"){
-  study_period <- c(as.Date("2012-01-01"), as.Date("2026-12-31"))
+if (db_name == "THIN_uk"){
+  study_period <- c(as.Date("2012-01-01"), as.Date("2022-12-31"))
+}
+if (db_name == "THIN_es"){
+  study_period <- c(as.Date("2014-01-01"), as.Date("2022-12-31"))
+}
+if (db_name == "THIN_it"){
+  study_period <- c(as.Date("2012-01-01"), as.Date("2022-12-31"))
+}
+if (db_name == "THIN_ro"){
+  study_period <- c(as.Date("2013-01-01"), as.Date("2022-12-31"))
 }
 
 
