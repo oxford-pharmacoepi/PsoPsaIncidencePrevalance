@@ -719,7 +719,10 @@ server <- function(input, output, session) {
         header = input$prevalence_table_header,
         groupColumn = input$prevalence_table_group_column,
         hide = input$prevalence_table_hide,
-        settingsColumn = omopgenerics::settingsColumns(res)
+        settingsColumn = omopgenerics::settingsColumns(res), 
+        .options = list(decimals = c(integer = 0, 
+                                        percentage = 4,
+                                        numeric = 4, proportion = 4))
       )
   })
   output$prevalence_table <- gt::render_gt({
