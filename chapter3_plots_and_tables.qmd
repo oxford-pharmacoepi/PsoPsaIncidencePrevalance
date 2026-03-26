@@ -32,7 +32,7 @@ result <- omopgenerics::importSummarisedResult(path = directory)
 ```{r}
 result |> omopgenerics::filterSettings(result_type == "summarise_characteristics") |>
   omopgenerics::filterGroup(grepl("psoriasis", .data$cohort_name)) |>
-  dplyr::filter(variable_name %in% c("Number subjects", "Age", "Sex", "Comorbidities" )) |>
+  dplyr::filter(variable_name %in% c("Number subjects", "Age", "Sex") | grepl("Comorbidities", .data$variable_name)) |>
   CohortCharacteristics::tableCharacteristics(hide = c("table_name", "cohort_name"), header = "cdm_name")
   
 ```
@@ -40,7 +40,7 @@ result |> omopgenerics::filterSettings(result_type == "summarise_characteristics
 ```{r}
 result |> omopgenerics::filterSettings(result_type == "summarise_characteristics") |>
   omopgenerics::filterGroup(grepl("psa_specific", .data$cohort_name)) |>
-  dplyr::filter(variable_name %in% c("Number subjects", "Age", "Sex", "Comorbidities" )) |>
+    dplyr::filter(variable_name %in% c("Number subjects", "Age", "Sex") | grepl("Comorbidities", .data$variable_name)) |>
   CohortCharacteristics::tableCharacteristics(hide = c("table_name", "cohort_name"), header = "cdm_name")
 ```
 # Incidence/Prevalence
@@ -87,9 +87,9 @@ theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1)) +
 
 
 
-#PSORIATIC ARTHRITIS 
+# PSORIATIC ARTHRITIS 
 
-##Figure 1a: Characterisation figure for y axis = overall incidence (analysis interval = overall), x axis = age, colour by sex (male and female), one graph per database 
+## Figure 1a: Characterisation figure for y axis = overall incidence (analysis interval = overall), x axis = age, colour by sex (male and female), one graph per database 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("incidence")) |>
   omopgenerics::filterSettings(!(denominator_age_group %in% c("18 to 150", "20 to 150")),  standardised_incidence == "FALSE", denominator_sex != "Both") |>
@@ -118,25 +118,24 @@ theme(axis.text.x = element_text(angle = 90, vjust = 0.5, hjust = 1)) +
 
 ## PSORIASIS 
 
-### Figure 2a: INCIDENCE Secular trends, overall age: 20-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM – do not include Italy (low number of records, state you only included countries with sufficient no.s of records) 
+### Figure 2a: INCIDENCE Secular trends, overall age: 20-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("incidence")) |>
   omopgenerics::filterSettings(denominator_age_group=="20 to 150",  standardised_incidence == "TRUE", denominator_sex == "Both") |>
   omopgenerics::filterAdditional(analysis_interval != "overall") |>
   omopgenerics::filterGroup(outcome_cohort_name == "psoriasis") |>
-  dplyr::filter(cdm_name != "THIN_it") |>
 
   IncidencePrevalence::plotIncidence(x = "incidence_end_date",  colour = c( "cdm_name"), line = TRUE, ribbon = TRUE) +
 
   labs(colour = "Database", fill = "Database")
 ```
-### Figure 2b: PREVALENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM – do not include Italy (low number of records) 
+### Figure 2b: PREVALENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("prevalence")) |>
   omopgenerics::filterSettings(denominator_age_group=="18 to 150", denominator_sex == "Both", analysis_type == "period prevalence") |>
   omopgenerics::filterAdditional(analysis_interval != "overall") |>
   omopgenerics::filterGroup(outcome_cohort_name == "psoriasis") |>
-  dplyr::filter(cdm_name != "THIN_it") |>
+ 
 
   IncidencePrevalence::plotPrevalence(x = "prevalence_end_date",  colour = c( "cdm_name"), line = TRUE, ribbon = TRUE) +
 
@@ -146,27 +145,25 @@ result |> omopgenerics::filterSettings(result_type %in% c("prevalence")) |>
 
 ## PSORIATIC ARTHRITIS 
 
-### Figure 2a: INCIDENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM – do not include Italy (low number of records, state you only included countries with sufficient no.s of records) 
+### Figure 2a: INCIDENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("incidence")) |>
   omopgenerics::filterSettings(denominator_age_group=="20 to 150",  standardised_incidence == "TRUE", denominator_sex == "Both") |>
   omopgenerics::filterAdditional(analysis_interval != "overall") |>
   omopgenerics::filterGroup(outcome_cohort_name == "psa_specific") |>
-  dplyr::filter(cdm_name != "THIN_it") |>
 
   IncidencePrevalence::plotIncidence(x = "incidence_end_date",  colour = c( "cdm_name"), line = TRUE, ribbon = TRUE) +
 
   labs(colour = "Database", fill = "Database")
 ```
 
-### Figure 2b: PREVALENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM – do not include Italy (low number of records) 
+### Figure 2b: PREVALENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM 
 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("prevalence")) |>
   omopgenerics::filterSettings(denominator_age_group=="18 to 150", denominator_sex == "Both", analysis_type == "period prevalence") |>
   omopgenerics::filterAdditional(analysis_interval != "overall") |>
   omopgenerics::filterGroup(outcome_cohort_name == "psa_specific") |>
-  dplyr::filter(cdm_name != "THIN_it") |>
 
   IncidencePrevalence::plotPrevalence(x = "prevalence_end_date",  colour = c( "cdm_name"), line = TRUE, ribbon = TRUE) +
 
