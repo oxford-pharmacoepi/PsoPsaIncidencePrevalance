@@ -12,6 +12,7 @@ codes <- importCodelist(here::here("1_InstantiateCohorts", "OutcomeCohorts"), "c
 codes_inc = codes[names(codes) != "psa_general"]
 
 
+
 #Incidence/Prevalence cohorts
 cdm$incprev_cohorts <- conceptCohort(cdm, conceptSet =codes_inc,
                                    name = "incprev_cohorts") |>
@@ -28,6 +29,8 @@ cdm$charact_cohorts <- conceptCohort(cdm, conceptSet = codes,
                           minPriorObservation = 365) |>
   exitAtObservationEnd() |>
   requireInDateRange(dateRange = study_period)
+
+
 
 
 

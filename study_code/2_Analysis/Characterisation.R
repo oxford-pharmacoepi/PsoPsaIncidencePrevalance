@@ -9,6 +9,7 @@ results[["overlap"]] <- summariseCohortOverlap(cdm$charact_cohorts)
 results[["chars"]] <- summariseCharacteristics(cdm$charact_cohorts)
 
 
+
 #AV cohort characteristics (aka table 1)
 
 # table one for comorbidities
@@ -16,9 +17,15 @@ results[["tableone"]] <-
   cdm$charact_cohorts |> # cdm[[charact_cohorts]] |>
   CohortCharacteristics::summariseCharacteristics(
     ageGroup = list(
-      "18-44" = c(18, 44),
-      "45-64" = c(45, 64),
-      "65+" = c(65, 150)
+      "18-19" = c(18, 19),
+      "20-29" = c(20, 29),
+      "30-39" = c(30, 39),
+      "40-49" = c(40, 49),
+      "50-59" = c(50, 59),
+      "60-69" = c(60, 69),
+      "70-79" = c(70, 79),
+      "80-89" = c(80, 89),
+      "90-150" = c(90, 150),
     ),
     cohortIntersectFlag = list(
       "comorbidities (anytime prior)" = list(targetCohortTable = "com_cohort", #com_cohort = instanciated tables with your comorbidities

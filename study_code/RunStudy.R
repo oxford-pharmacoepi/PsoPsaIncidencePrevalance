@@ -15,7 +15,9 @@ if (db_name == "THIN_it"){
 if (db_name == "THIN_ro"){
   study_period <- c(as.Date("2013-01-01"), as.Date("2022-12-31"))
 }
-
+if (db_name == "cdm_gold_202507"){
+  study_period <- c(as.Date("2012-01-01"), as.Date("2024-12-31"))
+}
 
 # instantiate study cohorts ----
 cli::cli_inform("INSTANTIATING STUDY COHORTS")

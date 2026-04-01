@@ -1,7 +1,7 @@
 
 
 
-results <- omopgenerics::importSummarisedResult(here::here("results"))
+#results <- omopgenerics::importSummarisedResult(here::here("results"))
 
 # plot using inc prev
 results %>%

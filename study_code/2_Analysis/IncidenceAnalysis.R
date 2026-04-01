@@ -4,7 +4,7 @@ cdm <- generateDenominatorCohortSet(
   cdm = cdm, name = "denominator_inc",
   cohortDateRange = study_period,
   ageGroup =list(
-    c(18, 150),
+    c(20, 150),
     c(20, 29),
     c(30, 39),
     c(40, 49),
@@ -34,7 +34,7 @@ cdm <- generateDenominatorCohortSet(
   cdm = cdm, name = "denominator_prev",
   cohortDateRange = study_period,
   ageGroup =list(
-    c(18, 150),
+    c(20, 150),
     c(20, 29),
     c(30, 39),
     c(40, 49),
