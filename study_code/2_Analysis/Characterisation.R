@@ -25,7 +25,7 @@ results[["tableone"]] <-
       "60-69" = c(60, 69),
       "70-79" = c(70, 79),
       "80-89" = c(80, 89),
-      "90-150" = c(90, 150),
+      "90-150" = c(90, 150)
     ),
     cohortIntersectFlag = list(
       "comorbidities (anytime prior)" = list(targetCohortTable = "com_cohort", #com_cohort = instanciated tables with your comorbidities
