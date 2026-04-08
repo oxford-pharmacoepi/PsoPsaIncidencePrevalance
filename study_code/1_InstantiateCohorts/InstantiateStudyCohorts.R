@@ -35,7 +35,7 @@ cdm$charact_cohorts <- conceptCohort(cdm, conceptSet = codes,
 
 
 #Comorbidities cohorts
-como_codes =  importCodelist(here::here("1_InstantiateCohorts", "Comorbidites"), "csv")
+como_codes =  importCodelist(here::here("1_InstantiateCohorts", "Comorbidites"), type = "csv")
 
 cdm$com_cohort <- conceptCohort(cdm, conceptSet = como_codes,
                                      name = "com_cohort")
@@ -44,12 +44,8 @@ cdm$com_cohort <- conceptCohort(cdm, conceptSet = como_codes,
 # ---- CHD cohort (Coronary Heart Disease composite) ---------------------------
 #' Create a CHD cohort by combining CAD NOS, myocardial infarction,
 #' stable angina (broad), and unstable angina into a single union cohort.
-cad_ids <- como_codes[ "cad_nos"]
-mi_ids <- como_codes["myocardial infarction"]
-ua_ids <- como_codes["unstable angina"]
-ua_ids <- como_codes["stable angina_broad"]
-
-chd_codelist <- unionCodelists(c(cad_ids, mi_ids, ua_ids, ua_ids))
+chd_codelist <- importCodelist(path =here::here("1_InstantiateCohorts", "CHD"), type = "csv")
+chd_codelist <- unionCodelists(chd_codelist)
 
 cdm$chd <- conceptCohort(
     cdm = cdm,
@@ -63,9 +59,10 @@ cdm$chd <- conceptCohort(
 #'   Condition codes OR total cholesterol >= 240 mg/dL (>= 6.2 mmol/L) OR
 #'   LDL cholesterol >= 160 mg/dL (>= 4.14 mmol/L)
 
-cond_ids <-como_codes["hypercholesterolemia_condition"]
-tc_ids   <- como_codes["total cholesterol"]
-ldl_ids  <- como_codes["ldl cholesterol"]
+hyp_codelist <- importCodelist(path = here::here("1_InstantiateCohorts", "Hypercholesterolaemia"), type = "csv")
+cond_ids <-hyp_codelist["hypercholesterolemia_condition"]
+tc_ids   <- hyp_codelist["total cholesterol"]
+ldl_ids  <- hyp_codelist["ldl cholesterol"]
 
   # Condition-based
 cdm$hyperchol_cond <- conceptCohort(
@@ -111,13 +108,14 @@ cdm$hypercholesterolaemia <- cdm$hypercholesterolaemia_tmp |>
 #'   HDL < 40 mg/dL (< 1.03 mmol/L)
 #'
 
+dyslip_codelist <- importCodelist(path = here::here("1_InstantiateCohorts", "Dyslipidemia"), type = "csv")
 
-  dyslip_ids    <- como_codes["dyslipidemia"]
-  hyperchol_ids <- como_codes["hypercholesterolemia_condition"]
-  tc_ids        <- como_codes["total cholesterol"]
-  ldl_ids       <- como_codes["ldl cholesterol"]
-  trig_ids      <- como_codes["triglyceride"]
-  hdl_ids       <- como_codes["hdl cholesterol"]
+  dyslip_ids    <- dyslip_codelist["dyslipidemia"]
+  hyperchol_ids <- dyslip_codelist["hypercholesterolemia_condition"]
+  tc_ids        <- dyslip_codelist["total cholesterol"]
+  ldl_ids       <- dyslip_codelist["ldl cholesterol"]
+  trig_ids      <- dyslip_codelist["triglyceride"]
+  hdl_ids       <- dyslip_codelist["hdl cholesterol"]
 
   cond_ids <- unionCodelists(c(dyslip_ids, hyperchol_ids))
 
@@ -180,44 +178,23 @@ cdm$dyslip_ldl <- measurementCohort(
 #' This cohort contains all entries of obesity disease codes (start date == end_date)
 #' for a subject.
 #'
+obesity_codelist <- importCodelist(path = here::here("1_InstantiateCohorts", "Obesity"), type = "csv")
+cond_ids <- obesity_codelist["obesity_condition"]
 
-cond_ids <- como_codes["obesity_condition"]
-
-cdm$obesity <- conceptCohort(
+cdm$obesity_cond <- conceptCohort(
     cdm = cdm,
     conceptSet = cond_ids,
-    name = "obesity",
+    name = "obesity_cond",
     exit = "event_start_date"
   )
 
-
-#' Generates an obesity cohort based on BMI entries that satisfy pre-defined thresholds.
-#' This cohort contains all entries of such BMI entries (start date == end_date)
-#' for a subject.
-#'
-#' @param cdm cdm
-#' @param tblName name of the table to write the obesity cohort
-#'
-#' @return cdm
-getObesityCohortsBMIAllEntries <- function(cdm, tblName) {
-  tblFilteredM <- "tbl_meas_filt"
-  tblBMICohort <- "tbl_bmi_cohort"
-  tblThres <- "tbl_thresholds"
-  # read csv with age, sex, bmi thresholds
-  thresPath <- here("extras", "BMI_cutoff.csv")
-  thresholds <- readr::read_csv(thresPath, show_col_types = FALSE)
-
-  cdm <- omopgenerics::insertTable(cdm, tblThres, thresholds, overwrite = TRUE)
-
   # create BMI cohort from measurement concept IDs
-  measurementConceptIds <- readConceptIds(
-    here("cohorts_complex", "obesity", "obesity_measurement.csv")
-  )
+measurementConceptIds <- obesity_codelist["obesity_measurement"]
 
-  cdm[[tblBMICohort]] <- conceptCohort(
+cdm$bmi_cohort <- conceptCohort(
     cdm = cdm,
     conceptSet = list("bmi" = measurementConceptIds),
-    name = tblBMICohort,
+    name = "bmi_cohort",
     exit = "event_start_date"
   )
 
@@ -226,93 +203,40 @@ getObesityCohortsBMIAllEntries <- function(cdm, tblName) {
     dplyr::pull(n)
 
   # Subset measurements table to BMI measurements
-  cdm[[tblFilteredM]] <- cdm$measurement %>%
+  cdm$filtered_measurement <- cdm$measurement %>%
     dplyr::filter(
       measurement_concept_id %in% measurementConceptIds,
       !is.na(value_as_number)
     ) %>%
-    dplyr::compute(name = tblFilteredM)
+    dplyr::compute(name = "filtered_measurement")
 
   # inner join with BMI cohort
-  cdm[[tblBMICohort]] <- cdm[[tblBMICohort]] %>%
+  cdm$bmi_cohort <- cdm$bmi_cohort %>%
     dplyr::inner_join(
-      cdm[[tblFilteredM]] |>
+      cdm$filtered_measurement |>
         select("subject_id" = "person_id","cohort_start_date" = "measurement_date", "value_as_number"),
       by = c("subject_id", "cohort_start_date")
     ) %>%
-    dplyr::compute(name = tblBMICohort)
+    dplyr::compute(name = "bmi_cohort")
 
-  # Add age and sex
-  cdm[[tblBMICohort]] <- cdm[[tblBMICohort]] %>%
-    PatientProfiles::addDemographics(
-      age = TRUE,
-      sex = TRUE,
-      priorObservation = FALSE,
-      futureObservation = FALSE,
-      name = tblBMICohort
-    )
 
-  # Add BMI threshold
-  cdm[[tblBMICohort]] <- cdm[[tblBMICohort]] %>%
-    dplyr::mutate(age_for_join = if_else(age >= 19, 19L, age)) %>%
-    dplyr::left_join(cdm[[tblThres]], by = c("age_for_join" = "year")) %>%
-    dplyr::mutate(
-      bmi_obese_threshold = dplyr::case_when(
-        sex == "Male" ~ male_bmi_limit,
-        sex == "Female" ~ female_bmi_limit,
-        TRUE ~ NA_real_
-      )
-    ) %>%
-    dplyr::compute(name = tblBMICohort)
 
-  # classify patients given the growth curves (z-score)
-  cdm[[tblBMICohort]] <- cdm[[tblBMICohort]] %>%
-    dplyr::mutate(
-      is_obese = dplyr::case_when(
-        value_as_number >= bmi_obese_threshold ~ TRUE,
-        TRUE ~ FALSE
-      )
-    ) %>%
-    dplyr::compute(name = tblBMICohort)
+cdm$bmi_cohort <- cdm$bmi_cohort %>%
+  filter(value_as_number >= 30)|>
+  select("cohort_definition_id", "subject_id", "cohort_start_date", "cohort_end_date") |>
+  distinct() |>
+  dplyr::compute(name = "bmi_cohort")
 
   # keep only BMI measurements classified as obese
-  cdm[[tblName]] <- cdm[[tblBMICohort]] %>%
-    dplyr::filter(is_obese == TRUE) %>%
-    select("cohort_definition_id", "subject_id", "cohort_start_date", "cohort_end_date") |>
-    distinct() |>
-    dplyr::compute(name = tblName) |>
-    omopgenerics::recordCohortAttrition("Add BMI values and filter out non-obese BMI entries")
-
-  return(cdm)
-}
-
-#' Wrapper: creates the full obesity cohort by combining disease codes + BMI
-#' measurement entries, then unions into a single "obesity" cohort.
-#'
-#' @param cdm CDM reference object
-#' @return Updated CDM with cdm$obesity cohort
-createObesityCohort <- function(cdm) {
-  logMessage("   - Obesity: disease codes cohort")
-  cdm <- getObesityCohortDiseaseCodesAllEntries(cdm, "obesity_cond")
-
-  logMessage("   - Obesity: BMI measurement cohort")
-  cdm <- getObesityCohortsBMIAllEntries(cdm, "obesity_meas")
 
   # Combine into single obesity cohort
-  cdm <- omopgenerics::bind(cdm$obesity_cond, cdm$obesity_meas, name = "obesity_combined")
+  cdm <- omopgenerics::bind(cdm$obesity_cond, cdm$bmi_cohort, name = "obesity_combined")
   cdm$obesity <- cdm$obesity_combined |>
     unionCohorts(
       cohortName = "obesity",
       name = "obesity",
       keepOriginalCohorts = FALSE
     )
-
-  return(cdm)
-}
-
-
-
-
 
 
 #Medication cohorts
