@@ -44,77 +44,63 @@ cdm$com_cohort <- conceptCohort(cdm, conceptSet = como_codes,
 # ---- CHD cohort (Coronary Heart Disease composite) ---------------------------
 #' Create a CHD cohort by combining CAD NOS, myocardial infarction,
 #' stable angina (broad), and unstable angina into a single union cohort.
-#'
-#' @param cdm CDM reference object
-#' @return Updated CDM with cdm$chd cohort
-createChdCohort <- function(cdm) {
-  cad_ids    <- readConceptIds(here("cohorts_complex", "chd", "cad_nos.csv"))
-  mi_ids     <- readConceptIds(here("cohorts_complex", "chd", "myocardial infarction.csv"))
-  ua_ids     <- readConceptIds(here("cohorts_complex", "chd", "unstable angina.csv"))
-  sa_b_ids   <- readConceptIds(here("cohorts_complex", "chd", "stable angina_broad.csv"))
+cad_ids <- como_codes[ "cad_nos"]
+mi_ids <- como_codes["myocardial infarction"]
+ua_ids <- como_codes["unstable angina"]
+ua_ids <- como_codes["stable angina_broad"]
 
-  all_ids <- unique(c(cad_ids, mi_ids, ua_ids, sa_b_ids))
+chd_codelist <- unionCodelists(c(cad_ids, mi_ids, ua_ids, ua_ids))
 
-  cdm$chd <- conceptCohort(
+cdm$chd <- conceptCohort(
     cdm = cdm,
-    conceptSet = list("chd" = all_ids),
+    conceptSet = chd_codelist,
     name = "chd",
-    exit = "event_start_date"
-  )
-  return(cdm)
-}
+    exit = "event_start_date")
 
 
 # ---- Hypercholesterolaemia cohort --------------------------------------------
 #' Create a Hypercholesterolaemia cohort:
 #'   Condition codes OR total cholesterol >= 240 mg/dL (>= 6.2 mmol/L) OR
 #'   LDL cholesterol >= 160 mg/dL (>= 4.14 mmol/L)
-#'
-#' @param cdm CDM reference object
-#' @return Updated CDM with cdm$hypercholesterolaemia cohort
-createHypercholesterolemiaCohort <- function(cdm) {
-  cond_ids <- readConceptIds(here("cohorts_complex", "dyslipidemia", "hypercholesterolemia_condition.csv"))
-  tc_ids   <- readConceptIds(here("cohorts_complex", "dyslipidemia", "total cholesterol.csv"))
-  ldl_ids  <- readConceptIds(here("cohorts_complex", "dyslipidemia", "ldl cholesterol.csv"))
+
+cond_ids <-como_codes["hypercholesterolemia_condition"]
+tc_ids   <- como_codes["total cholesterol"]
+ldl_ids  <- como_codes["ldl cholesterol"]
 
   # Condition-based
-  cdm$hyperchol_cond <- conceptCohort(
+cdm$hyperchol_cond <- conceptCohort(
     cdm = cdm,
-    conceptSet = list("hypercholesterolaemia_cond" = cond_ids),
+    conceptSet = cond_ids,
     name = "hyperchol_cond",
     exit = "event_start_date"
   )
 
   # Total cholesterol >= 240 mg/dL (unit 8840) or >= 6.2 mmol/L (unit 8753)
-  cdm$hyperchol_tc <- measurementCohort(
+cdm$hyperchol_tc <- measurementCohort(
     cdm = cdm,
-    conceptSet = list("hyperchol_tc" = tc_ids),
+    conceptSet = tc_ids,
     valueAsNumber = list("hyperchol_tc" = list("8840" = c(240, Inf), "8753" = c(6.2, Inf))),
     name = "hyperchol_tc"
   )
 
   # LDL cholesterol >= 160 mg/dL (unit 8840) or >= 4.14 mmol/L (unit 8753)
-  cdm$hyperchol_ldl <- measurementCohort(
+cdm$hyperchol_ldl <- measurementCohort(
     cdm = cdm,
-    conceptSet = list("hyperchol_ldl" = ldl_ids),
+    conceptSet =  ldl_ids,
     valueAsNumber = list("hyperchol_ldl" = list("8840" = c(160, Inf), "8753" = c(4.14, Inf))),
     name = "hyperchol_ldl"
   )
 
-  # Union all three
-  cdm <- omopgenerics::bind(
+cdm <- omopgenerics::bind(
     cdm$hyperchol_cond, cdm$hyperchol_tc, cdm$hyperchol_ldl,
     name = "hypercholesterolaemia_tmp"
   )
-  cdm$hypercholesterolaemia <- cdm$hypercholesterolaemia_tmp |>
+cdm$hypercholesterolaemia <- cdm$hypercholesterolaemia_tmp |>
     unionCohorts(
       cohortName = "hypercholesterolaemia",
       name = "hypercholesterolaemia",
       keepOriginalCohorts = FALSE
     )
-
-  return(cdm)
-}
 
 # ---- Dyslipidemia cohort -----------------------------------------------------
 #' Create a Dyslipidemia cohort:
@@ -124,20 +110,19 @@ createHypercholesterolemiaCohort <- function(cdm) {
 #'   triglycerides >= 200 mg/dL (>= 2.3 mmol/L) OR
 #'   HDL < 40 mg/dL (< 1.03 mmol/L)
 #'
-#' @param cdm CDM reference object
-#' @return Updated CDM with cdm$dyslipidemia cohort
-createDyslipidemiaCohort <- function(cdm) {
-  dyslip_ids    <- readConceptIds(here("cohorts_complex", "dyslipidemia", "dyslipidemia.csv"))
-  hyperchol_ids <- readConceptIds(here("cohorts_complex", "dyslipidemia", "hypercholesterolemia_condition.csv"))
-  tc_ids        <- readConceptIds(here("cohorts_complex", "dyslipidemia", "total cholesterol.csv"))
-  ldl_ids       <- readConceptIds(here("cohorts_complex", "dyslipidemia", "ldl cholesterol.csv"))
-  trig_ids      <- readConceptIds(here("cohorts_complex", "dyslipidemia", "triglyceride.csv"))
-  hdl_ids       <- readConceptIds(here("cohorts_complex", "dyslipidemia", "hdl cholesterol.csv"))
 
-  cond_ids <- unique(c(dyslip_ids, hyperchol_ids))
+
+  dyslip_ids    <- como_codes["dyslipidemia"]
+  hyperchol_ids <- como_codes["hypercholesterolemia_condition"]
+  tc_ids        <- como_codes["total cholesterol"]
+  ldl_ids       <- como_codes["ldl cholesterol"]
+  trig_ids      <- como_codes["triglyceride"]
+  hdl_ids       <- como_codes["hdl cholesterol"]
+
+  cond_ids <- unionCodelists(c(dyslip_ids, hyperchol_ids))
 
   # Condition-based
-  cdm$dyslip_cond <- conceptCohort(
+cdm$dyslip_cond <- conceptCohort(
     cdm = cdm,
     conceptSet = list("dyslip_cond" = cond_ids),
     name = "dyslip_cond",
@@ -145,7 +130,7 @@ createDyslipidemiaCohort <- function(cdm) {
   )
 
   # Total cholesterol >= 240 mg/dL or >= 6.2 mmol/L
-  cdm$dyslip_tc <- measurementCohort(
+cdm$dyslip_tc <- measurementCohort(
     cdm = cdm,
     conceptSet = list("dyslip_tc" = tc_ids),
     valueAsNumber = list("dyslip_tc" = list("8840" = c(240, Inf), "8753" = c(6.2, Inf))),
@@ -153,9 +138,9 @@ createDyslipidemiaCohort <- function(cdm) {
   )
 
   # LDL >= 160 mg/dL or >= 4.14 mmol/L
-  cdm$dyslip_ldl <- measurementCohort(
+cdm$dyslip_ldl <- measurementCohort(
     cdm = cdm,
-    conceptSet = list("dyslip_ldl" = ldl_ids),
+    conceptSet = ldl_ids,
     valueAsNumber = list("dyslip_ldl" = list("8840" = c(160, Inf), "8753" = c(4.14, Inf))),
     name = "dyslip_ldl"
   )
@@ -163,7 +148,7 @@ createDyslipidemiaCohort <- function(cdm) {
   # Triglycerides >= 200 mg/dL or >= 2.3 mmol/L
   cdm$dyslip_trig <- measurementCohort(
     cdm = cdm,
-    conceptSet = list("dyslip_trig" = trig_ids),
+    conceptSet = trig_ids,
     valueAsNumber = list("dyslip_trig" = list("8840" = c(200, Inf), "8753" = c(2.3, Inf))),
     name = "dyslip_trig"
   )
@@ -171,7 +156,7 @@ createDyslipidemiaCohort <- function(cdm) {
   # HDL < 40 mg/dL or < 1.03 mmol/L
   cdm$dyslip_hdl <- measurementCohort(
     cdm = cdm,
-    conceptSet = list("dyslip_hdl" = hdl_ids),
+    conceptSet = hdl_ids,
     valueAsNumber = list("dyslip_hdl" = list("8840" = c(0, 39.99), "8753" = c(0, 1.0299))),
     name = "dyslip_hdl"
   )
@@ -188,8 +173,6 @@ createDyslipidemiaCohort <- function(cdm) {
       keepOriginalCohorts = FALSE
     )
 
-  return(cdm)
-}
 
 
 # ---- Obesity cohort ----------------------------------------------------------
@@ -197,21 +180,16 @@ createDyslipidemiaCohort <- function(cdm) {
 #' This cohort contains all entries of obesity disease codes (start date == end_date)
 #' for a subject.
 #'
-#' @param cdm cdm
-#' @param tblName name of the table to write the obesity cohort
-#'
-#' @return cdm
-getObesityCohortDiseaseCodesAllEntries <- function(cdm, tblName) {
-  cond_ids <- readConceptIds(here("cohorts_complex", "obesity", "obesity_condition.csv"))
 
-  cdm[[tblName]] <- conceptCohort(
+cond_ids <- como_codes["obesity_condition"]
+
+cdm$obesity <- conceptCohort(
     cdm = cdm,
-    conceptSet = list("obesity_condition" = cond_ids),
-    name = tblName,
+    conceptSet = cond_ids,
+    name = "obesity",
     exit = "event_start_date"
   )
-  return(cdm)
-}
+
 
 #' Generates an obesity cohort based on BMI entries that satisfy pre-defined thresholds.
 #' This cohort contains all entries of such BMI entries (start date == end_date)
