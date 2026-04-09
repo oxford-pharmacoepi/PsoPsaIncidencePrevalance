@@ -170,5 +170,11 @@ result |> omopgenerics::filterSettings(result_type %in% c("prevalence")) |>
   labs(colour = "Database", fill = "Database")
 ```
 
-
+## Code Use
+```{r}
+result |> omopgenerics::filterSettings(result_type == "cohort_code_use") |>
+  dplyr::arrange(group_level) |>
+  CodelistGenerator::tableCohortCodeUse()
+  
+```
 
