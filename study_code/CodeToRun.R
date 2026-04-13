@@ -23,11 +23,11 @@ library(CohortSurvival)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
-#db_name<-"cdm_gold_202507"; server_dbi<-"cdm_gold_202507"
+db_name<-"cdm_gold_202507"; server_dbi<-"cdm_gold_202507"
 #db_name<-"THIN_be"; server_dbi<-Sys.getenv("DBI_THIN_be")
 #db_name<-"THIN_es"; server_dbi <-Sys.getenv("DBI_THIN_es")
 #db_name<-"THIN_it"; server_dbi <-Sys.getenv("DBI_THIN_it")
-db_name<-"THIN_ro"; server_dbi <-Sys.getenv("DBI_THIN_ro")
+#db_name<-"THIN_ro"; server_dbi <-Sys.getenv("DBI_THIN_ro")
 #db_name<-"THIN_uk"; server_dbi <-Sys.getenv("DBI_THIN_uk")
 # Set output folder location -----
 # the path to a folder where the results from this analysis will be saved
@@ -43,7 +43,7 @@ password<- Sys.getenv("DB_PASSWORD")
 port<- Sys.getenv("DB_PORT")
 host<- Sys.getenv("DB_HOST")
 #server_dbi<-"cdm_gold_202507"
-server_dbi<-Sys.getenv("DBI_THIN_be")
+#server_dbi<-Sys.getenv("DBI_THIN_be")
 #server_dbi <-Sys.getenv("DBI_THIN_es")
 #server_dbi <-Sys.getenv("DBI_THIN_it")
 #server_dbi <-Sys.getenv("DBI_THIN_ro")
