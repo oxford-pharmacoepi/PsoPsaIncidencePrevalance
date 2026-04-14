@@ -1,5 +1,6 @@
 # Load packages ------
 
+
 renv::restore()
 
 # load r packages
@@ -23,8 +24,8 @@ library(CohortSurvival)
 
 # database metadata and connection details -----
 # The name/ acronym for the database
-db_name<-"cdm_gold_202507"; server_dbi<-"cdm_gold_202507"
-#db_name<-"THIN_be"; server_dbi<-Sys.getenv("DBI_THIN_be")
+#db_name<-"cdm_gold_202507"; server_dbi<-"cdm_gold_202507"
+db_name<-"THIN_be"; server_dbi<-Sys.getenv("DBI_THIN_be")
 #db_name<-"THIN_es"; server_dbi <-Sys.getenv("DBI_THIN_es")
 #db_name<-"THIN_it"; server_dbi <-Sys.getenv("DBI_THIN_it")
 #db_name<-"THIN_ro"; server_dbi <-Sys.getenv("DBI_THIN_ro")
