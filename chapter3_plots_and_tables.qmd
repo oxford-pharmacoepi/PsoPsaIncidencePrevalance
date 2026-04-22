@@ -132,7 +132,7 @@ result |> omopgenerics::filterSettings(result_type %in% c("incidence")) |>
 ### Figure 2b: PREVALENCE Secular trends, overall age: 18-150, analysis interval = years, x-axis = year (analysis interval), colour by CDM 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("prevalence")) |>
-  omopgenerics::filterSettings(denominator_age_group=="18 to 150", denominator_sex == "Both", analysis_type == "period prevalence") |>
+  omopgenerics::filterSettings(denominator_age_group=="20 to 150", denominator_sex == "Both", analysis_type == "period prevalence") |>
   omopgenerics::filterAdditional(analysis_interval != "overall") |>
   omopgenerics::filterGroup(outcome_cohort_name == "psoriasis") |>
  
@@ -161,7 +161,7 @@ result |> omopgenerics::filterSettings(result_type %in% c("incidence")) |>
 
 ```{r}
 result |> omopgenerics::filterSettings(result_type %in% c("prevalence")) |>
-  omopgenerics::filterSettings(denominator_age_group=="18 to 150", denominator_sex == "Both", analysis_type == "period prevalence") |>
+  omopgenerics::filterSettings(denominator_age_group=="20 to 150", denominator_sex == "Both", analysis_type == "period prevalence") |>
   omopgenerics::filterAdditional(analysis_interval != "overall") |>
   omopgenerics::filterGroup(outcome_cohort_name == "psa_specific") |>
 
